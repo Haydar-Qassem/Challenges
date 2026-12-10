@@ -1,0 +1,82 @@
+.challenge-nodes {
+  position: absolute;
+  inset: 0;
+}
+
+.challenge-node {
+  position: absolute;
+
+  transform: translate(-50%, -50%);
+
+  width: 64px;
+  height: 64px;
+
+  border-radius: 50%;
+  border: 3px solid;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.node-icon {
+  font-size: 30px;
+}
+
+.node-label {
+  position: absolute;
+  top: calc(100% + 8px);
+
+  padding: 4px 12px;
+  border-radius: 20px;
+
+  background: rgba(15, 20, 35, 0.9);
+  color: white;
+
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Available nodes */
+
+.challenge-node.available {
+  background: #282b38;
+  border-color: #f4c66e;
+  color: #f4c66e;
+
+  box-shadow:
+    0 0 12px rgba(244, 198, 110, 0.6),
+    0 0 30px rgba(244, 198, 110, 0.25);
+}
+
+.challenge-node.available:hover {
+  transform: translate(-50%, -50%) scale(1.18);
+
+  box-shadow:
+    0 0 20px rgba(244, 198, 110, 0.9),
+    0 0 45px rgba(244, 198, 110, 0.4);
+}
+
+/* Locked nodes */
+
+.challenge-node.locked {
+  background: rgba(30, 35, 50, 0.85);
+  border-color: #85899c;
+  color: #85899c;
+
+  opacity: 0.65;
+  cursor: not-allowed;
+
+  box-shadow: 0 0 15px rgba(160, 165, 190, 0.2);
+}
+
+.challenge-node.locked .node-label {
+  color: #aeb1c0;
+}

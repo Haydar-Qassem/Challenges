@@ -1,0 +1,11 @@
+{
+  "nav": {
+    "home": "Home",
+    "profile": "Profile"
+  },
+  "notFound": {
+    "pageTitle": "Page Not Found",
+    "title": "Page Not Found",
+    "description": "The page you are looking for might have been moved, deleted, or never existed."
+  }
+}

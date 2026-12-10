@@ -1,0 +1,67 @@
+:root {
+  /* font families */
+  --font-primary: "Inter", sans-serif;
+  --arabic-font: "Cairo", sans-serif;
+
+  /* colors */
+  --color-bg: #090d16;
+  --color-bg-elevated: #111827;
+  --color-surface: rgba(17, 24, 39, 0.72);
+  --color-text: #f1f5f9;
+  --color-text-muted: #8290a5;
+  --color-accent: #ff9f43;
+  --color-accent-soft: #ffb36b;
+  --color-accent-glow: rgba(255, 159, 67, 0.22);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-danger: #dc5555;
+  --color-success: #3dcc8a;
+  --red: "#ef4444";
+  --yellow: "#facc15";
+  --green: "#22c55e";
+
+  /* sizes */
+}
+
+/* CSS Reset & Globals */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: var(--color-bg);
+  color: var(--color-text);
+  text-decoration: none;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: min(1200px, calc(100% - 40px));
+  max-width: 1200px;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin: 0 auto;
+}
+
+/* RTL Support */
+[dir="rtl"] body,
+[dir="rtl"] button,
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  font-family: var(--arabic-font), var(--font-primary);
+}

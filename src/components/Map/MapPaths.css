@@ -1,0 +1,34 @@
+.map-paths {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.path-line {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.path-active {
+  stroke: #f5c66b;
+  stroke-dasharray: 10 12;
+  filter: drop-shadow(0 0 5px #f5c66b);
+  animation: path-flow 20s linear infinite;
+}
+
+.path-locked {
+  stroke: #a4a8bd;
+  stroke-width: 3;
+  stroke-dasharray: 8 12;
+  opacity: 0.55;
+}
+
+@keyframes path-flow {
+  to {
+    stroke-dashoffset: -220;
+  }
+}
